@@ -114,7 +114,7 @@ Raven opens at `https://chat.example.com/raven`. See the Pilot [production guide
 If you already have a bench, install Raven the usual way:
 
 ```bash
-bench get-app https://github.com/frappe/raven
+bench get-app https://github.com/arown-academy/raven
 bench --site your-site install-app raven
 ```
 
